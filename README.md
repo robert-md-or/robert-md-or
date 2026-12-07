@@ -1,6 +1,6 @@
 ## Robert Moldovan-Duse
 
-Software engineer based in Romania, with a background in applied electronics and robotics.
+Software developer based in Romania, with a background in applied electronics and robotics.
 I work on web applications in TypeScript and Angular, and I'm building experience in systems
 programming: C/C++, Windows kernel drivers and the tooling around them.
 
