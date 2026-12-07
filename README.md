@@ -1,98 +1,67 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Robert+%F0%9F%91%8B;Software+Engineer;AI+%26+LLM+Enthusiast;Building+things+that+actually+work;Always+learning" alt="Typing SVG" />
-</div>
+## Robert Moldovan-Duse
 
-<br/>
+Software engineer based in Romania, with a background in applied electronics and robotics.
+I work on web applications in TypeScript and Angular, and I'm building experience in systems
+programming: C/C++, Windows kernel drivers and the tooling around them.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge&logo=ngrx&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white"/>
-</div>
+### Current focus
 
-<div align="center">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI%20%26%20LLM-8B5CF6?style=for-the-badge&logo=openai&logoColor=white"/>
-</div>
+- **Frontend engineering** — Angular and NgRx in large TypeScript codebases, with a focus on
+  predictable state management and maintainable architecture.
+- **Systems programming** — Windows kernel-mode development (WDM/PortCls, KMDF), IRQL-aware code,
+  IOCTL interfaces, Driver Verifier and static analysis.
+- **AI engineering** — LLM-based applications, embeddings and semantic search, and integrating
+  AI APIs into backend services.
+- **Testing and security** — end-to-end testing with Playwright, and security fundamentals with
+  Kali Linux tooling.
 
-<br/>
+### Recent work
 
----
+**Virtual Tone Microphone** 
+A Windows virtual microphone driver that generates sine, square and noise signals, controlled from
+user mode through a custom IOCTL interface.
 
-###  About Me
+- WaveRT capture driver for x64 and ARM64, tested under Driver Verifier with no PREfast warnings
+- Cross-platform C client library with a stable ABI, plus a CLI tool
+- Qt 6 engineering GUI with live signal plot, presets and an end-to-end monitor that measures
+  the microphone output against the configured values
+- CI with unit tests, sanitizers, static analysis and multi-architecture driver builds
 
-```typescript
-const robert = {
-  location: "Oradea, Romania ",
-  role: "Software Engineer",
-  focus: ["AI", "LLM Applications", "Backend Systems"],
-  workingOn: "NgRx",
-  background: ["Applied Electronics", "Robotics"],
-  stack: ["TypeScript", "Angular", "React", "C#", ".NET"],
-  infrastructure: ["Linux", "Docker"],
-  hobbies: ["Self-hosting", "Retro Apple", "Robotics"],
-};
-```
+### Tech stack
 
----
+**Languages**
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-###  What I'm Into
+**Frameworks**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=ngrx&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
 
-**Software** — building, debugging and figuring out how things work under the hood.
+**Testing**
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GoogleTest](https://img.shields.io/badge/GoogleTest-4285F4?style=flat-square&logo=google&logoColor=white)
 
-**AI** — LLM applications, AI APIs and turning AI capabilities into useful software.
+**Systems & tools**
+![Windows Drivers](https://img.shields.io/badge/Windows_Drivers-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+### Outside work
 
-**Systems** — Linux, Docker, networking, self-hosting and everything that runs behind the interface.
+Self-hosting and home lab infrastructure, electronics and robotics projects, and restoring
+vintage Apple hardware.
 
-**Hardware** — electronics, robotics and old Apple hardware.
+### Contact
 
----
-
-###  Currently
-
-Working with **NgRx** and large TypeScript codebases while exploring the deeper side of AI engineering.
-
-Learning more about **Python, machine learning, LLM architectures, embeddings, semantic search and AI-powered backend systems.**
-
----
-
-###  GitHub
----
-
-###  GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=robert-md-or&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-</div>
-
----
-
-
----
-
-###  Find Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/robert-moldovan-duse-332642246">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/robert-md-or">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>Build it. Break it. Understand it. Make it better.</sub>
-</div>
-
+[LinkedIn](https://www.linkedin.com/in/robert-moldovan-duse-332642246) ·
+[GitHub](https://github.com/robert-md-or)
